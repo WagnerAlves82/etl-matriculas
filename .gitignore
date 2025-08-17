@@ -1,0 +1,48 @@
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Ambientes virtuais
+env/
+venv/
+ENV/
+
+# Dados locais
+data/
+*.db
+*.sqlite
+
+# Credenciais
+*credentials*.json
+*.key
+.env
+
+# Arquivos temporários
+temp/
+*.tmp
+*.log
+
+# PDFs de exemplo
+*.pdf
+*.PDF
+
+# Dependências externas pesadas
+external/tesseract/
+external/poppler/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups
+backup_*/
+*.bak
